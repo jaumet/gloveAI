@@ -12,6 +12,14 @@ qualsevol assistent d'IA (Claude, ChatGPT, Gemini o un model local) amb els meus
 criteris. La idea és la del programari lliure: la configuració és meva, està en git,
 és portable i se'n pot fer fork.
 
+## Instal·lació
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/jaumet/gloveAI/main/install.sh | bash
+```
+
+Detalls, requisits i opcions gratuïtes a [INSTALL.md](INSTALL.md).
+
 ## Estructura
 
 | Fitxer | Capa | On va a cada eina |
@@ -21,6 +29,8 @@ criteris. La idea és la del programari lliure: la configuració és meva, està
 | `context/` | Qui soc, què faig, materials de referència. | Fitxers de projecte / Knowledge |
 | `skills/` | Procediments empaquetats (format SKILL.md). | Skills de Claude; a la resta, enganxats com a instruccions |
 | `adaptadors/` | Com muntar el kit a cada proveïdor. | — |
+| `soul-curt.md` | Versió curta per a camps amb límit de caràcters. | ChatGPT gratuït, preferències de Claude |
+| `install.sh` | Instal·lador d'una sola ordre. | — |
 | `proves/` | Bateria per mesurar si la customització aguanta. | — |
 
 ## Ordre de càrrega (de més a menys estable)
