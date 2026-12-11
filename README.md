@@ -1,8 +1,8 @@
-# gloveIA — kit base de customització d'IA
+# gloveAI — kit base de customització d'IA
 
 *Per què "glove"*: el programari lliure s'adapta a qui el fa servir com un guant,
 perquè l'evoluciona el comú. El programari propietari evoluciona segons el que decideix
-el departament de màrqueting. gloveIA aplica la mateixa idea a les IA: que s'ajustin
+el departament de màrqueting. gloveAI aplica la mateixa idea a les IA: que s'ajustin
 a la mà de l'usuari.
 
 Versió 0.2 (esborrany) · Llicències: textos CC BY-SA 4.0, scripts GPL-3.0 (vegeu `LICENSING.md`)
